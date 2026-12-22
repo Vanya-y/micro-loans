@@ -1,0 +1,14 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+sqlalchemy>=2.0
+pymysql>=1.1
+cryptography>=42
+pydantic>=2.6
+pydantic-settings>=2.2
+python-multipart>=0.0.20
+python-dotenv>=1.0
+bcrypt>=4.1
+PyJWT>=2.8
+pyotp>=2.9
+qrcode[pil]>=8.0
+reportlab>=4.2

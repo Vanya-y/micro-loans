@@ -1,0 +1,6 @@
+Credence 2.0 | Start with README.md
+Create the empty MySQL database and import schema.sql once before setup_demo.py.
+For an existing database use the Upgrade section and preserve .local and .env.
+For synthetic registration set DEMO_MAIL=true, use a .test address and read its code with mailbox.py.
+Back up .local/documents.key, authenticator.key, issuer.key, stores and registry state securely.
+Use npm run chain for local persistence. Run python deploy_registry.py once against that node before starting the API.

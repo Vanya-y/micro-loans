@@ -1,0 +1,22 @@
+export,original
+loan_ref,Prefixed rownames
+issue_month,issue_month in YYYY-MM
+monthly_income_usd,annual_income divided by 12
+application_type,application_type
+purpose,loan_purpose
+annual_income_usd,annual_income
+employment_years,emp_length
+debt_to_income_pct,debt_to_income
+delinquencies_2y,delinq_2y
+accounts_never_late_pct,account_never_delinq_percent
+principal_usd,loan_amount
+tenure_months,term
+annual_rate_pct,interest_rate
+installment_usd,installment
+source_grade,grade
+loan_status,loan_status
+balance_usd,balance
+total_paid_usd,paid_total
+principal_paid_usd,paid_principal
+interest_paid_usd,paid_interest
+late_fees_paid_usd,paid_late_fees

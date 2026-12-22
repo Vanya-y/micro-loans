@@ -1,0 +1,24 @@
+{
+  "issued_loan_status": {
+    "Current": 9375,
+    "Fully Paid": 447,
+    "In Grace Period": 67,
+    "Late (31-120 days)": 66,
+    "Charged Off": 7,
+    "Late (16-30 days)": 38
+  },
+  "credit_accounts": {
+    "train": {
+      "accounts": 18000,
+      "defaults": 3982
+    },
+    "calibration": {
+      "accounts": 6000,
+      "defaults": 1327
+    },
+    "test": {
+      "accounts": 6000,
+      "defaults": 1327
+    }
+  }
+}

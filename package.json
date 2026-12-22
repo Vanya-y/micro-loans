@@ -1,0 +1,26 @@
+{
+  "name": "lending-ipfs",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@helia/unixfs": "^8.0.9",
+    "blockstore-fs": "^4.0.1",
+    "esbuild": "^0.28.2",
+    "lucide-react": "^1.94.0",
+    "multiformats": "^14.0.8",
+    "playwright-core": "^1.66.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@foundry-rs/anvil": "^1.7.1",
+    "ethers": "^6.17.0",
+    "hardhat": "^3.25.0",
+    "solc": "^0.8.30"
+  },
+  "scripts": {
+    "build": "esbuild frontend/main.jsx --bundle --minify --loader:.woff2=file --loader:.mp4=file --loader:.jpg=file --outfile=public/main.js",
+    "chain": "anvil --host 127.0.0.1 --port 8545 --chain-id 31337 --state .local/evm.json --state-interval 5 --preserve-historical-states --silent"
+  }
+}
