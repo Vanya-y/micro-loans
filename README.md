@@ -298,4 +298,5 @@ Refresh after changes. Web Crypto signing requires localhost or HTTPS. Running d
 or browser-test.mjs separately adds synthetic records. For isolated validation use
 python qa/run.py as documented above.
 #   m i c r o - l o a n s  
+ #   m i c r o - l o a n s  
  
